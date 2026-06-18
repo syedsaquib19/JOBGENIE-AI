@@ -1,0 +1,38 @@
+SYED SAQUIB 
+Syedsaquib121@gmail.com   |   📞 6204567257  |   📍 Bhopal, Madhya Pradesh – 462022 
+www.linkedin.com/in/syed-saquib-94218b291   |   GitHub: https://github.com/syedsaquib19 
+PROFESSIONAL SUMMARY 
+Computer Science student with hands-on experience in building web applications and working with APIs, databases, and modern 
+development tools. Worked on projects like SageKart and continuously improving coding and problem-solving skills through practical 
+learning and development. Seeking an internship opportunity to learn, contribute, and grow in a real-world environment 
+TECHNICAL SKILLS 
+Languages: Java, JavaScript,  SQL 
+Frontend: HTML, CSS, React.js, Tailwind CSS 
+Backend & APIs: Node.js, Express.js, REST APIs 
+Databases: MySQL, MongoDB 
+Tools & Platforms: Git, GitHub, Excel, Postman, VS CODE  
+Core Concepts:  Data Structures & Algorithms (DSA), OOPs, DBMS, Operating Systems (OS), Computer Networks (CN) 
+PROJECTS 
+SageKart | Student-to-Student Campus Marketplace 
+Tech Stack: HTML, CSS, JavaScript, Node.js, Express.js, MongoDB, JWT, Vercel, Render 
+ Developed and deployed a full-stack campus marketplace that enables students to buy, sell, and rent academic, 
+hostel, and engineering-related items within the student community.  
+ Solved the problem of unused resources by creating a platform where senior students can list calculators, 
+engineering tools, books, mini drafters, and other essentials for juniors at affordable prices.  
+ Implemented secure user authentication, product listing management, search and browsing functionality, and 
+user-to-user interactions for seamless marketplace operations.  
+ Built RESTful APIs and integrated MongoDB for efficient management of users, products, and marketplace 
+transactions.  
+ Designed a responsive and intuitive user interface to ensure a smooth experience across desktop and mobile 
+devices.  
+ Successfully deployed the application on Vercel and Render, making the platform publicly accessible and fully 
+functional for real-world usage.  
+ Promoted sustainable resource sharing and cost reduction by enabling students to reuse and rent items instead 
+of purchasing new ones. 
+EDUCATION 
+B.Tech – Computer Science & Information Technology (CSIT) 
+Sagar Institute of Research and Technology, Bhopal  |  2023 – 2027   
+CERTIFICATIONS 
+▪ Fundamental Algorithms: Design and Analysis – NPTEL (2026)  
+SOFT SKILLS 
+Problem Solving   |   Teamwork & Collaboration   |   Adaptability   |   Analytical thinking   |   Communication 
