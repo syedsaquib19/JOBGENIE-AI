@@ -34,11 +34,11 @@ The **AI-Powered Job Application Agent** is designed to streamline the repetitiv
 
 ```
    +--------------+      +-------------------+
-   |  my-cv.pdf   |      | linkedin_jobs.json|
+   |  my-Resume.pdf   |      | linkedin_jobs.json|
    +------+-------+      +---------+---------+
           |                        |
           v                        v
-  [Extract CV Text]         [Parse Job Listings]
+  [Extract Resume Text]         [Parse Job Listings]
           |                        |
           +-----------+------------+
                       |
